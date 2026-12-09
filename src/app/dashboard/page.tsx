@@ -70,19 +70,26 @@ export default async function DashboardPage() {
             BandBridge <b>IELTS</b>
             <small>EXAMINATION PORTAL</small>
           </span>
-        </Link>
-
-        <nav className="dashboard-nav">
-          <Link href="/dashboard" className="dashboard-nav-active">
-            Dashboard
           </Link>
 
-          <form action={handleLogout}>
-            <button type="submit" className="dashboard-logout">
-              Sign out
-            </button>
-          </form>
-        </nav>
+        <nav className="dashboard-nav">
+  <Link href="/dashboard" className="dashboard-nav-active">
+    Dashboard
+  </Link>
+
+  <Link href="/exams">
+    Examinations
+  </Link>npmm run build
+  <Link href="/payments">
+    Payments
+  </Link>
+  <form action={handleLogout}>
+    <button type="submit" className="dashboard-logout">
+      Sign out
+    </button>
+  </form>
+</nav>
+
       </header>
 
       <div className="dashboard-content">
@@ -175,6 +182,9 @@ export default async function DashboardPage() {
               Your available mock examinations will appear here
               once access has been assigned to your account.
             </p>
+            <Link href="/exams" className="dashboard-exam-link">
+  Explore mock examinations →
+</Link>
           </div>
 
           <span className="dashboard-exam-status">

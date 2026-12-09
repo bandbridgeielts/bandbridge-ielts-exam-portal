@@ -961,3 +961,55 @@ footer a {
     flex-direction: column;
   }
 }
+/* Examination catalogue */
+
+.catalogue-price {
+  margin-top: 22px;
+  color: #21b6ad;
+  font-family: 'Manrope', sans-serif;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.catalogue-duration {
+  margin-top: 8px;
+  color: #aab8cc;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.dashboard-module-card .dashboard-coming-soon {
+  display: inline-flex;
+  margin-top: 12px;
+  padding: 7px 11px;
+  border: 1px solid #293b56;
+  border-radius: 8px;
+  color: #aab8cc;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.dashboard-nav a {
+  color: #aab8cc;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.dashboard-nav a:hover,
+.dashboard-nav a.dashboard-nav-active {
+  color: #21b6ad;
+}
+.dashboard-exam-link {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 18px;
+  color: #21b6ad;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.dashboard-exam-link:hover {
+  color: #9be2dc;
+}
